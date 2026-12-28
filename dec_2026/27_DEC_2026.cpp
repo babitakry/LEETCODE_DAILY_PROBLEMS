@@ -1,6 +1,5 @@
 // 3894. Traffic Signal Color
 
-
 #include<string>
 using namespace std;
 
